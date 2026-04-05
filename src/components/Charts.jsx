@@ -31,7 +31,7 @@ const Charts = () => {
   const COLORS = ["#0088FE", "#00C49F", "#FFBB28", "#FF8042"];
 
   return (
-    <div className="grid grid-cols-1 md:grid-cols-2 gap-4 mt-6">
+    <div className="grid grid-cols-1 lg:grid-cols-3 gap-4 mt-6">
 
       {/* Line Chart */}
       <div className="bg-white p-4 rounded-2xl shadow-md">

@@ -30,18 +30,18 @@ const TransactionTable = () => {
 
       <table className="w-full text-left">
         <thead>
-          <tr className="border-b">
-            <th>Date</th>
-            <th>Amount</th>
-            <th>Category</th>
-            <th>Type</th>
+          <tr className="border-b  hover:bg-gray-100 transition">
+            <th className="py-2 text-gray-600">Date</th>
+            <th className="py-2 text-gray-600">Amount</th>
+            <th className="py-2 text-gray-600">Category</th>
+            <th className="py-2 text-gray-600">Type</th>
             {role === "admin" && <th>Action</th>}
           </tr>
         </thead>
 
         <tbody>
           {filtered.map((t) => (
-            <tr key={t.id} className="border-b">
+            <tr key={t.id} className="border-b  hover:bg-gray-100 transition">
               <td>{t.date}</td>
               <td>₹{t.amount}</td>
               <td>{t.category}</td>

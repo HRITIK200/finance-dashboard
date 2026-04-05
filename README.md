@@ -85,40 +85,11 @@ src/
 
 ---
 
-## ⚙️ Setup Instructions
-
-1. Clone the repository
-
-```bash
-git clone https://github.com/your-username/finance-dashboard.git
-cd finance-dashboard
-```
-
-2. Install dependencies
-
-```bash
-npm install
-```
-
-3. Run the project
-
-```bash
-npm run dev
-```
-
-4. Open in browser
-
-```
-http://localhost:5173
-```
-
----
-
 ## 🌐 Deployment
 
 This project is deployed on Vercel:
 
-👉 (Add your Vercel link here after deployment)
+(https://finance-dashboard-one-khaki.vercel.app/)
 
 ---
 
